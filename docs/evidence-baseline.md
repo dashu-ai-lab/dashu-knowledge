@@ -131,7 +131,7 @@ All planning artifacts complete!
 ### 阻塞清单
 
 - `KNOWLEDGE_TEST_POSTGRES_DSN` 未设置：6 条 `--- SKIP`，隔离空库同条件复测未取得（详见「跳过用例」与 `docs/fixture-blockers.md`）。
-- `go1.24.0` 工具链同条件复测未取得：本机 `go1.27.5`，当前工具链结果单列。
+- `go1.24.0` arm64 原生同条件复测未取得：`go1.24.0 darwin/amd64` 下三项命令已复核通过（见「环境口径」），架构不同不构成同条件复测；本机 arm64 侧仅 `go1.27.5`，仍单列为阻塞，不手写替代校验结论。
 - 独立恢复对账权威、逐操作受众/动作实际值、可信绑定事实、批准与源修订、精确正文复现、成果交接与收费模型计价上界：均属 `KN-G1`–`KN-G5` 门禁首份交付物，见 `docs/gate-pending.md`。
 - C-10 列表/详情 `404001` 口径差异待契约联签方裁定；`PRODUCTION_SIGNOFF` 仍为 `GATE_PENDING`。
 - `dashu-document` 既有未提交改动与 `openspec` 仓其他在途变更按 C-09 不归因、不作为证据。
