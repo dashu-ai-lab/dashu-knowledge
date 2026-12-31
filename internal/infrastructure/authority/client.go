@@ -13,8 +13,8 @@ import (
 	"net/url"
 	"time"
 
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 候选接入坐标由责任域给出首份交付物；每项只承载一类权威事实，不合并判权。

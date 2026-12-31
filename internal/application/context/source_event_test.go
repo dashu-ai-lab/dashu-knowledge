@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // TestSourceEventBranch 只接受源权威可证修订；自报事件、错修订与乱序重放均阻断。

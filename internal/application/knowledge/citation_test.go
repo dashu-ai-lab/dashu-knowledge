@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // TestReadCitationRevalidates 每次读回都按原引用 ID 在线复核，不接受缓存或版本替换。

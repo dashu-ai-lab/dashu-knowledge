@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-knowledge/internal/application"
-	"dashu-knowledge/internal/infrastructure/authority"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/authority"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // fakeAuth 通过构造函数注入，不使用运行时打桩或演示凭据回退。

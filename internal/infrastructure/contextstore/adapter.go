@@ -7,9 +7,9 @@ import (
 	"errors"
 	"fmt"
 
-	contextapp "dashu-knowledge/internal/application/context"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform/specconst"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // Adapter 把三表仓储映射为应用用例声明的窄端口，不把 *sql.DB 传出基础设施层。

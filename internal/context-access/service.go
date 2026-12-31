@@ -10,11 +10,11 @@ import (
 	"net/http"
 	"strings"
 
-	"dashu-knowledge/internal/application"
-	contextapp "dashu-knowledge/internal/application/context"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 10 项上下文候选加 1 项交接候选；两项知识访问迁移路由不在此包注册。

@@ -3,8 +3,8 @@ package authority
 import (
 	"context"
 
-	contextapp "dashu-knowledge/internal/application/context"
-	"dashu-knowledge/internal/platform/specconst"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 权威侧裁决只回布尔或最小稳定引用，不回正文、令牌或清单。

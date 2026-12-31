@@ -14,10 +14,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jackc/pgx/v5/pgconn"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/jackc/pgx/v5/pgconn"
 )
 
 // 隔离空库正反例只作设计侧自洽证据，不代表生产同条件复测或结构冻结。

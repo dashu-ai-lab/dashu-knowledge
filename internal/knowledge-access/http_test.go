@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // fakePorts 通过构造函数注入，替代 Identity、检索与源权威，不使用运行时打桩。

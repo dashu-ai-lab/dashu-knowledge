@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // strictFixture 是传输层测试夹具，不代表领域契约模型。

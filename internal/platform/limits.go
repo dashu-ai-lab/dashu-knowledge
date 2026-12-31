@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 候选上限类别：请求/响应字节、类内/跨类条数与截止时间分别量测。

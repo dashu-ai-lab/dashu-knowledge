@@ -2,7 +2,7 @@
 // 本包不依赖应用、基础设施、传输层或数据库，全部规则可离线表驱动验证。
 package contextdomain
 
-import "dashu-knowledge/internal/platform/specconst"
+import "github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 
 // ScopeKind 是范围类型枚举，决定是否需要批准且不允许自报提升。
 type ScopeKind string

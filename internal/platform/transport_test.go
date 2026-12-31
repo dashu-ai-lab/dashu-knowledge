@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 func TestResolveRequestID(t *testing.T) {

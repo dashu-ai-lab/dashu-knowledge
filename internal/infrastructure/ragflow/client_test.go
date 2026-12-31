@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"dashu-knowledge/internal/application"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 var chunkBody = `{"code":0,"data":{"chunks":[{"id":"cit-01","document_id":"doc-01",` +

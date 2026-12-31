@@ -4,10 +4,10 @@ import (
 	"context"
 	"fmt"
 
-	"dashu-knowledge/internal/application"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // CitationSource 是与知识访问用例共享的应用层检索端口，不经 HTTP 回环。

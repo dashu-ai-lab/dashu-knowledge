@@ -8,9 +8,9 @@ import (
 	"sync"
 	"testing"
 
-	contextapp "dashu-knowledge/internal/application/context"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform/specconst"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 本文件仅提供「模拟」级证据：内存事务快照不冒充隔离 PostgreSQL 空库同条件复测。

@@ -6,8 +6,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 var confidencePattern = regexp.MustCompile(`^(0(\.[0-9]+)?|1(\.0+)?)$`)

@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // TestMeasureLimitsSeparately 逐类量测载荷、时限与条数上限，不折叠成单一最大值。

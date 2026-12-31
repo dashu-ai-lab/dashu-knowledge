@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 读取类动作由在线权威逐次复核，不以持久回执充当当前授权。

@@ -14,12 +14,12 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/jackc/pgx/v5/stdlib"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/contextstore"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 
-	contextapp "dashu-knowledge/internal/application/context"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/infrastructure/contextstore"
-	"dashu-knowledge/internal/platform/specconst"
+	_ "github.com/jackc/pgx/v5/stdlib"
 )
 
 // 隔离联调所需的环境与候选开关名称集中声明，便于重复执行。

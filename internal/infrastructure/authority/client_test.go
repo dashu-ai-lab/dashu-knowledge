@@ -8,10 +8,10 @@ import (
 	"sync"
 	"testing"
 
-	"dashu-knowledge/internal/application"
-	contextapp "dashu-knowledge/internal/application/context"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 权威侧正反样本的精确摘要与 UTC 时间，不携带正文、令牌或凭据。

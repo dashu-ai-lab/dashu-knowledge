@@ -4,9 +4,9 @@ import (
 	"errors"
 	"testing"
 
-	"dashu-knowledge/internal/infrastructure/authority"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/authority"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // productionConfig 是可复用的完整生产配置基线，缺项由用例逐项注入。

@@ -3,8 +3,8 @@ package contextapp
 import (
 	"context"
 
-	"dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 记忆读取动作由在线权威逐次复核，回执不替代当前许可。

@@ -5,11 +5,11 @@ package authority
 import (
 	"context"
 
-	"dashu-knowledge/internal/application"
-	contextapp "dashu-knowledge/internal/application/context"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // FailClosed 实现全部权威与投影端口；每一项都显式失败，不返回空集合或默认放行。

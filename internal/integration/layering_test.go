@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-knowledge/internal/infrastructure/authority"
-	"dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/authority"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
 )
 
 // repoRoot 是相对本包的仓库根，静态断言只读源码、不改正式文档。

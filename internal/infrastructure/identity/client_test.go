@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"dashu-knowledge/internal/application"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 const okPrincipal = `{"tenant_id":"tenant","environment":"test","client":"bff",` +

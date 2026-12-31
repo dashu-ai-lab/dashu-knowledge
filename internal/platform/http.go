@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // Envelope 是接口规范 §2.1 固定的三字段响应；data 为空也必须出现。

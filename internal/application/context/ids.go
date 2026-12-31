@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // invalidatedNow 由服务端给出失效时点，不接受客户端自报时间。

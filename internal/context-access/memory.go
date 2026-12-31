@@ -3,8 +3,8 @@ package contextaccess
 import (
 	"net/http"
 
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
 )
 
 // createMemory 恰一内容与来源规则由领域校验，外部引用须有可证来源。

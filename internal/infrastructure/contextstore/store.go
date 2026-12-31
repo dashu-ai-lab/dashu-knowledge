@@ -8,9 +8,9 @@ import (
 	"errors"
 	"fmt"
 
-	_ "github.com/jackc/pgx/v5/stdlib"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 
-	"dashu-knowledge/internal/platform/specconst"
+	_ "github.com/jackc/pgx/v5/stdlib"
 )
 
 // 仓储不擅自执行 DDL 或回填；启动与测试都只面对已由 DBA 建立的隔离空库。

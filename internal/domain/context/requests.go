@@ -1,8 +1,8 @@
 package contextdomain
 
 import (
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // GlossaryCreate 是词库创建请求；synonyms 为可选数组但元素必须合法。

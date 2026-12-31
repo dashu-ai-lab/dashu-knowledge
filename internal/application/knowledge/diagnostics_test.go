@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // TestFaultOrOnlyRegisteredCodes 层间错误只保留已登记码与可安全展示描述。

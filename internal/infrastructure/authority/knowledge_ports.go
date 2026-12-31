@@ -3,9 +3,9 @@ package authority
 import (
 	"context"
 
-	"dashu-knowledge/internal/application"
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 权威侧线规只在本包内作最小投影，不进入领域规则或对外契约。

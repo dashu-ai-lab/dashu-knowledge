@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-knowledge/internal/application"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 权威策略修订与最早期限的测试常量，非法或空值代表期限不可证。

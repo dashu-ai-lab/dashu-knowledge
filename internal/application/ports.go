@@ -5,7 +5,7 @@ package application
 import (
 	"context"
 
-	"dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
 )
 
 // Principal 只承载可信认证结果，租户、环境与主体不接受请求自报。

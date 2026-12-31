@@ -3,9 +3,9 @@ package contextaccess
 import (
 	"net/http"
 
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // resolve 是只读命令：不接受幂等键、If-Match 或任何写入头。

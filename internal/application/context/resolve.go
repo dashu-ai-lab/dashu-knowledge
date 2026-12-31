@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"time"
 
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 解析是只读命令，不产生写入幂等或条件错误，也不返回清单与游标。

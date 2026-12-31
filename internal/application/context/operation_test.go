@@ -7,8 +7,8 @@ import (
 	"sync"
 	"testing"
 
-	"dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // TestReplayKeepsOriginalKey 覆盖同键同参恢复、异参、回执丢失、批准未决与撤权重放。

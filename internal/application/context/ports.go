@@ -5,7 +5,7 @@ package contextapp
 import (
 	"context"
 
-	"dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
 )
 
 // Scope 是认证结果派生的可信作用域，不接受请求自报。

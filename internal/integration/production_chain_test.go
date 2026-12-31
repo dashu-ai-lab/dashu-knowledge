@@ -12,14 +12,14 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-knowledge/internal/application"
-	contextapp "dashu-knowledge/internal/application/context"
-	knowledgeapp "dashu-knowledge/internal/application/knowledge"
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/infrastructure/authority"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	knowledgeapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/knowledge"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/authority"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 精确版本摘要与引用坐标；不含查询原文、摘录或凭据。

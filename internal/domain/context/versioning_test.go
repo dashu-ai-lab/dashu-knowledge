@@ -3,7 +3,7 @@ package contextdomain
 import (
 	"testing"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 func glossaryEntry() GlossaryEntry {

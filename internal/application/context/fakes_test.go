@@ -4,8 +4,8 @@ import (
 	"context"
 	"sync"
 
-	"dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // fakeStore 以构造函数注入的内存结构替代真实事务仓储，不使用运行时打桩。

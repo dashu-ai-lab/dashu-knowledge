@@ -6,18 +6,18 @@ import (
 	"net/http"
 	"strings"
 
-	_ "github.com/jackc/pgx/v5/stdlib"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	contextapp "github.com/dashu-ai-lab/dashu-knowledge/internal/application/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/context-access"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/authority"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/contextstore"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/identity"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/infrastructure/ragflow"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/knowledge-access"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 
-	"dashu-knowledge/internal/application"
-	contextapp "dashu-knowledge/internal/application/context"
-	"dashu-knowledge/internal/application/knowledge"
-	"dashu-knowledge/internal/context-access"
-	"dashu-knowledge/internal/infrastructure/authority"
-	"dashu-knowledge/internal/infrastructure/contextstore"
-	"dashu-knowledge/internal/infrastructure/identity"
-	"dashu-knowledge/internal/infrastructure/ragflow"
-	"dashu-knowledge/internal/knowledge-access"
-	"dashu-knowledge/internal/platform/specconst"
+	_ "github.com/jackc/pgx/v5/stdlib"
 )
 
 // 逐操作动作键与宿主目录一致；配置未提供动作即由入口失败关闭。

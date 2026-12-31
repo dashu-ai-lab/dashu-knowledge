@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // Config 是组合根唯一的配置来源：受众、动作、外部基址与候选开关均显式注入。

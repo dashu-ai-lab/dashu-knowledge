@@ -10,8 +10,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // DocumentVersion 是权威文档版本引用；digest 是版本摘要而非片段正文摘要。

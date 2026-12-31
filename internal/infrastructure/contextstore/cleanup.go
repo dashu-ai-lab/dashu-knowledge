@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 清理查询以失效/过期/创建时间为前导条件，命中 schema.sql 已有的前导索引。

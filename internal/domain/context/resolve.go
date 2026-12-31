@@ -3,8 +3,8 @@ package contextdomain
 import (
 	"unicode/utf8"
 
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 上下文类别与委托种类由权威声明，不接受正文自报扩权。

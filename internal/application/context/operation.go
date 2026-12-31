@@ -7,9 +7,9 @@ import (
 	"errors"
 	"fmt"
 
-	"dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 持久命令状态与类别集中声明，避免散落字符串充当业务事实。

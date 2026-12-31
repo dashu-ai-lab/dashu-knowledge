@@ -1,8 +1,8 @@
 package contextdomain
 
 import (
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // VersionTransition 是一次版本推进的值对象：旧版停用、新版成为唯一当前版本。

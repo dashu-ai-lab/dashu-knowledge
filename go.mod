@@ -1,4 +1,4 @@
-module dashu-knowledge
+module github.com/dashu-ai-lab/dashu-knowledge
 
 go 1.24.0
 

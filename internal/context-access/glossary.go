@@ -4,9 +4,9 @@ import (
 	"net/http"
 	"strings"
 
-	contextdomain "dashu-knowledge/internal/domain/context"
-	"dashu-knowledge/internal/platform"
-	"dashu-knowledge/internal/platform/specconst"
+	contextdomain "github.com/dashu-ai-lab/dashu-knowledge/internal/domain/context"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // listGlossary 只返回当前、可见、有效词项，逐页验权由用例完成。

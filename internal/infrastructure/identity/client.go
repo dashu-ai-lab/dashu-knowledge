@@ -13,9 +13,9 @@ import (
 	"strings"
 	"time"
 
-	"dashu-knowledge/internal/application"
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // 验真路径与出站时限是候选接入坐标，实际受众与动作仍待 KN-G1 联签。

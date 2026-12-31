@@ -4,9 +4,9 @@ import (
 	"context"
 	"strings"
 
-	"dashu-knowledge/internal/application"
-	"dashu-knowledge/internal/domain/knowledge"
-	"dashu-knowledge/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/application"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/domain/knowledge"
+	"github.com/dashu-ai-lab/dashu-knowledge/internal/platform/specconst"
 )
 
 // fakePorts 通过构造函数注入替代绑定权威、源 ACL、索引与引用投影。
