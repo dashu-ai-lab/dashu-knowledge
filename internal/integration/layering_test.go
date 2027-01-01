@@ -276,7 +276,8 @@ const (
 	conflictRegisterRel = "docs/conflict-register.md"
 	gateRegisterRel     = "docs/gate-pending.md"
 	evidenceRel         = "docs/evidence-baseline.md"
-	deltaSpecRel        = "../openspec/changes/dashu-knowledge-dev/specs"
+	// deltaSpecRel 指向正式移交归档的增量规格，不读取主规格或早期快照。
+	deltaSpecRel = "../openspec/changes/archive/2026-12-31-dashu-knowledge-dev/specs"
 )
 
 // conflictClasses 是 D10 登记的六类冲突，每行须有登记内容/默认阻断/责任域/所需证据。

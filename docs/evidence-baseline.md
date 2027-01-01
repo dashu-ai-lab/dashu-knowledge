@@ -86,17 +86,17 @@
 
 ## 第 8 组门禁移交清单（合并所需）
 
-变更 ID：`dashu-knowledge-dev`（schema `spec-driven`，变更目录 `openspec/changes/dashu-knowledge-dev`）。本清单是开发线门禁移交材料，「移交 ≠ 解除 ≠ 启用」；不写成联签、契约冻结、真实联验或生产放行证据，5 个增量规格不并入 `openspec/specs/` 主规格。
+变更 ID：`dashu-knowledge-dev`（schema `spec-driven`，正式归档目录 `openspec/changes/archive/2026-12-31-dashu-knowledge-dev`）。本清单是开发线门禁移交材料，「移交 ≠ 解除 ≠ 启用」；不写成联签、契约冻结、真实联验或生产放行证据，5 个增量规格不并入 `openspec/specs/` 主规格。
 
 ### 合并所需的 5 个增量规格链接
 
 | 增量规格 | 链接 | 需求前缀 |
 |---|---|---|
-| 知识访问 API | [knowledge-access-api](../../openspec/changes/dashu-knowledge-dev/specs/knowledge-access-api/spec.md) | `KNDA` |
-| 上下文解析 | [knowledge-context-resolve](../../openspec/changes/dashu-knowledge-dev/specs/knowledge-context-resolve/spec.md) | `KNDR` |
-| 上下文维护 | [knowledge-context-maintenance](../../openspec/changes/dashu-knowledge-dev/specs/knowledge-context-maintenance/spec.md) | `KNDM` |
-| 上下文持久化 | [knowledge-context-persistence](../../openspec/changes/dashu-knowledge-dev/specs/knowledge-context-persistence/spec.md) | `KNDP` |
-| 宿主装配 | [knowledge-host-assembly](../../openspec/changes/dashu-knowledge-dev/specs/knowledge-host-assembly/spec.md) | `KNDH` |
+| 知识访问 API | [knowledge-access-api](../../openspec/changes/archive/2026-12-31-dashu-knowledge-dev/specs/knowledge-access-api/spec.md) | `KNDA` |
+| 上下文解析 | [knowledge-context-resolve](../../openspec/changes/archive/2026-12-31-dashu-knowledge-dev/specs/knowledge-context-resolve/spec.md) | `KNDR` |
+| 上下文维护 | [knowledge-context-maintenance](../../openspec/changes/archive/2026-12-31-dashu-knowledge-dev/specs/knowledge-context-maintenance/spec.md) | `KNDM` |
+| 上下文持久化 | [knowledge-context-persistence](../../openspec/changes/archive/2026-12-31-dashu-knowledge-dev/specs/knowledge-context-persistence/spec.md) | `KNDP` |
+| 宿主装配 | [knowledge-host-assembly](../../openspec/changes/archive/2026-12-31-dashu-knowledge-dev/specs/knowledge-host-assembly/spec.md) | `KNDH` |
 
 ### 校验输出
 
